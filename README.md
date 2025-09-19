@@ -42,13 +42,19 @@ npm run dev
 npm run build
 ```
 
+## GitHub 仓库
+
+项目已托管在 GitHub：[https://github.com/XUXIKAI886/duibituyulan.git](https://github.com/XUXIKAI886/duibituyulan.git)
+
 ## 部署到 GitHub Pages
 
-1. 在 GitHub 上创建新仓库
-2. 推送代码到 main 分支
-3. 在仓库设置中启用 GitHub Pages
-4. 选择 GitHub Actions 作为源
-5. 代码推送后会自动部署
+1. ✅ 项目已推送到 GitHub 仓库
+2. 在仓库设置中启用 GitHub Pages：
+   - 进入仓库 → Settings → Pages
+   - Source 选择 "GitHub Actions"
+   - 代码推送后会自动部署
+
+部署后访问地址：`https://xuxikai886.github.io/duibituyulan/`
 
 ## 使用说明
 
